@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corée sans avion</title>
+<meta name="description" content="Aller en Corée du Sud sans avion, c'est possible ? Route de la soie, ferries, récits : tous les itinéraires bas carbone en 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: un magazine de voyage chaleureux, joueur, tutoiement, lecture confortable
+   IDEA: un article de blog WordPress, colonne de lecture + barre latérale, comme une page de carnet de route
+   PICTURE: une illustration de rails et de ferry vers la Corée à l'aube, puis une ligne de métro Paris -> Incheon
+   COLOUR and TYPE: blanc, encre, rouge et bleu du taegeuk coréen ; Manrope pour les titres, Source Serif 4 pour le texte
+   LAYOUT: bandeau, en-tête de site, grande image, titre et méta, colonne 720px + barre latérale, pied de page */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141518);--paper:light-dark(#f5f3f0,#1d1f23);--ink:light-dark(#1d1c1a,#ecebe8);--muted:light-dark(#5e5a55,#a9a6a1);
+--line:light-dark(#e3dfd9,#33363c);--red:light-dark(#c8342a,#ff7a6b);--blue:light-dark(#1f4a9c,#8db3ff);--soft:light-dark(#fbeeec,#2a1f1f);--softb:light-dark(#eaf0fb,#1c2433)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 "Source Serif 4",Georgia,serif;overflow-x:clip}
+a{color:var(--blue);text-underline-offset:3px}
+a:hover{color:var(--red)}
+h1,h2,h3,.sans{font-family:Manrope,system-ui,sans-serif}
+.notice{background:var(--ink);color:var(--bg);font:500 13px/1.4 Manrope,sans-serif;text-align:center;padding:8px 16px}
+.site{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+.site .in{max-width:1180px;margin:auto;display:flex;align-items:center;gap:24px;padding:14px max(4vw,16px);flex-wrap:wrap}
+.logo{font:800 22px Manrope,sans-serif;color:var(--ink);text-decoration:none}
+.logo span{color:var(--red)}
+.site nav{display:flex;gap:20px;flex-wrap:wrap;font:500 15px Manrope,sans-serif;margin-left:auto}
+.site nav a{color:var(--ink);text-decoration:none}
+.site nav a.on{color:var(--red)}
+.hero{max-width:1180px;margin:28px auto 0;padding:0 max(4vw,16px)}
+.hero figure{margin:0}
+.hero svg{display:block;width:100%;height:auto;border-radius:14px}
+figcaption{font:500 13px/1.4 Manrope,sans-serif;color:var(--muted);margin-top:8px}
+.head{max-width:1180px;margin:auto;padding:28px max(4vw,16px) 8px}
+.cat{display:inline-block;font:700 13px Manrope,sans-serif;color:var(--red);text-decoration:none;margin-right:12px}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.08;margin:10px 0 16px;text-wrap:balance;max-width:20ch}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;font:500 14px Manrope,sans-serif;color:var(--muted)}
+.avatar{width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;display:inline-grid;place-items:center;font:800 13px Manrope;vertical-align:middle;margin-right:6px}
+.wrap{max-width:1180px;margin:auto;padding:24px max(4vw,16px) 64px;display:grid;grid-template-columns:minmax(0,720px) minmax(0,300px);gap:56px;justify-content:space-between}
+.lead{font-size:21px;line-height:1.6}
+.author{border-left:4px solid var(--blue);background:var(--softb);padding:14px 18px;border-radius:0 10px 10px 0;font-size:16px;margin:24px 0}
+.toc{background:var(--paper);border-radius:12px;padding:18px 22px;margin:28px 0;font:500 15px/1.5 Manrope,sans-serif}
+.toc strong{display:block;margin-bottom:6px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:4px 0}
+article h2{font-size:clamp(24px,3vw,30px);line-height:1.2;margin:48px 0 12px;text-wrap:balance}
+article h3{font-size:19px;margin:28px 0 6px}
+article p{margin:0 0 18px}
+article ol.steps{padding-left:22px}
+article ol.steps li{margin-bottom:12px}
+.box{border-radius:12px;padding:16px 20px;margin:22px 0;font-size:16.5px}
+.box.warn{background:var(--soft);border:1px solid color-mix(in srgb,var(--red) 30%,transparent)}
+.box.tip{background:var(--softb);border:1px solid color-mix(in srgb,var(--blue) 30%,transparent)}
+.verdict{font-family:Manrope,sans-serif;font-weight:700;font-size:17px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:14px 0;margin:24px 0}
+.tbl{overflow-x:auto;margin:20px 0}
+table{border-collapse:collapse;width:100%;font:15px/1.45 Manrope,sans-serif}
+th{text-align:left;font-weight:700;border-bottom:2px solid var(--ink);padding:10px 12px 8px 0}
+td{border-bottom:1px solid var(--line);padding:10px 12px 10px 0;vertical-align:top}
+td.y{color:var(--blue);font-weight:700}td.n{color:var(--red);font-weight:700}
+.src{font:500 13px/1.5 Manrope,sans-serif;color:var(--muted)}
+.route{background:var(--paper);border-radius:14px;padding:22px 20px 18px;margin:26px 0}
+.route h3{margin:0 0 14px;font-size:16px}
+.route ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.route li{position:relative;text-align:center;font:600 13px/1.3 Manrope,sans-serif;padding-top:30px}
+.route li::before{content:"";position:absolute;top:9px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--bg);border:3px solid var(--blue);z-index:1}
+.route li::after{content:"";position:absolute;top:14px;left:50%;width:100%;height:4px;background:var(--blue)}
+.route li:last-child::after{display:none}
+.route li.gap::after{background:repeating-linear-gradient(90deg,var(--red) 0 6px,transparent 6px 11px)}
+.route li.sea::after{background:repeating-linear-gradient(90deg,var(--blue) 0 3px,transparent 3px 6px)}
+.route li.end::before{background:var(--red);border-color:var(--red)}
+.route small{display:block;font-weight:500;color:var(--muted);margin-top:2px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px;font:500 13px Manrope,sans-serif;color:var(--muted)}
+.legend i{display:inline-block;width:26px;height:4px;vertical-align:middle;margin-right:6px}
+.proof{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:var(--paper);border-radius:14px;padding:20px;margin:22px 0}
+.proof .n{font:800 34px/1 Manrope,sans-serif;color:var(--red)}
+.proof .n small{display:block;font:500 13px Manrope;color:var(--muted);margin-top:4px}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font:700 17px/1.4 Manrope,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";color:var(--red);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:10px 0 0;font-size:17px}
+.faq summary:focus-visible,.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.cta{background:var(--red);color:#fff;border-radius:16px;padding:26px 24px;margin:40px 0 10px}
+.cta h2{margin:0 0 8px;color:#fff;font-size:26px}
+.cta p{margin:0 0 16px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:#fff;color:#1d1c1a;font:700 15px Manrope,sans-serif;text-decoration:none;margin:4px 8px 4px 0}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.btn:hover{color:#c8342a}
+.btn.ghost:hover{color:#fff;background:rgba(255,255,255,.15)}
+.sources{font-size:15px;line-height:1.6}
+.sources ul{padding-left:20px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0}
+.tags a{font:600 13px Manrope,sans-serif;background:var(--paper);color:var(--ink);text-decoration:none;padding:6px 12px;border-radius:999px}
+aside{font:15px/1.55 Manrope,sans-serif}
+aside .card{border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:22px}
+aside h3{font-size:15px;margin:0 0 10px}
+aside ul{list-style:none;margin:0;padding:0}
+aside li{padding:9px 0;border-bottom:1px solid var(--line)}
+aside li:last-child{border:0}
+aside li a{color:var(--ink);text-decoration:none;font-weight:600}
+aside li a:hover{color:var(--red)}
+aside li span{display:block;color:var(--muted);font-size:13px;font-weight:500}
+.sticky{position:sticky;top:90px}
+footer{background:var(--ink);color:var(--bg);font:500 14px/1.6 Manrope,sans-serif}
+footer .in{max-width:1180px;margin:auto;padding:36px max(4vw,16px);display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+footer a{color:var(--bg)}
+@media(max-width:960px){.wrap{grid-template-columns:minmax(0,1fr);gap:24px}.sticky{position:static}}
+@media(max-width:640px){body{font-size:17px}.lead{font-size:19px}.site nav{margin-left:0;gap:14px;font-size:14px}
+.route ol{grid-template-columns:minmax(0,1fr)}.route li{text-align:left;padding:0 0 18px 34px}
+.route li::before{top:3px;left:0;margin-left:0}.route li::after{top:16px;left:5px;width:4px;height:100%}
+.route li.gap::after{background:repeating-linear-gradient(180deg,var(--red) 0 6px,transparent 6px 11px)}
+.route li.sea::after{background:repeating-linear-gradient(180deg,var(--blue) 0 3px,transparent 3px 6px)}
+.proof{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.train{animation:roll 9s ease-in-out infinite alternate}@keyframes roll{from{transform:translateX(-30px)}to{transform:translateX(40px)}}}
+</style>
+</head>
+<body>
+<div class="notice">Maquette d'article proposée pour le blog HOURRAIL! dans le cadre d'un devoir de marketing. Page non publiée par HOURRAIL!.</div>
+
+<header class="site"><div class="in">
+  <a class="logo" href="https://www.hourrail.voyage/">HOURRAIL<span>!</span> <span style="color:var(--muted);font-weight:500;font-size:14px">· le blog</span></a>
+  <nav aria-label="Menu">
+    <a href="https://www.hourrail.voyage/fr/itineraires">Itinéraires</a>
+    <a class="on" href="https://www.hourrail.voyage/">Blog</a>
+    <a href="https://www.hourrail.voyage/">Guides</a>
+    <a href="https://www.hourrail.voyage/">Club</a>
+  </nav>
+</div></header>
+
+<div class="hero"><figure>
+<svg viewBox="0 0 1200 520" role="img" aria-label="Itinéraire pour aller en Corée du Sud sans avion : un train roule vers la mer où un ferry attend à l'aube">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2f63"/><stop offset=".55" stop-color="#c8566a"/><stop offset="1" stop-color="#f6b77d"/></linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3946f"/><stop offset="1" stop-color="#3b3f72"/></linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c2a4f"/><stop offset="1" stop-color="#1b1a33"/></linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff1c9"/><stop offset=".6" stop-color="#ffd38a"/><stop offset="1" stop-color="#ffd38a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="520" fill="url(#sky)"/>
+  <circle cx="860" cy="300" r="120" fill="url(#sun)"/>
+  <circle cx="860" cy="300" r="46" fill="#fff4d6"/>
+  <g fill="#fff" opacity=".7"><circle cx="120" cy="60" r="1.6"/><circle cx="260" cy="40" r="1.2"/><circle cx="420" cy="80" r="1.4"/><circle cx="560" cy="34" r="1"/><circle cx="1080" cy="56" r="1.5"/><circle cx="980" cy="110" r="1"/></g>
+  <rect y="318" width="1200" height="202" fill="url(#sea)"/>
+  <g stroke="#ffe8bf" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M800 340h120M780 360h160M812 382h96M790 404h140"/></g>
+  <path d="M0 330 C120 250 210 280 300 240 C400 200 470 260 560 250 C640 245 700 300 760 360 C780 400 800 460 820 520 L0 520Z" fill="#3a3563"/>
+  <path d="M0 360 C140 300 260 330 360 300 C460 270 560 330 640 345 C700 360 740 420 770 520 L0 520Z" fill="url(#hill)"/>
+  <g transform="translate(930 330)">
+    <path d="M0 40 L210 40 L190 72 L18 72Z" fill="#f4efe8"/>
+    <path d="M18 72 L190 72 L184 82 L24 82Z" fill="#c8342a"/>
+    <rect x="40" y="14" width="120" height="26" rx="4" fill="#ffffff"/>
+    <rect x="70" y="-6" width="64" height="20" rx="3" fill="#ffffff"/>
+    <g fill="#1f4a9c"><rect x="52" y="22" width="14" height="10" rx="2"/><rect x="74" y="22" width="14" height="10" rx="2"/><rect x="96" y="22" width="14" height="10" rx="2"/><rect x="118" y="22" width="14" height="10" rx="2"/><rect x="140" y="22" width="12" height="10" rx="2"/></g>
+    <rect x="96" y="-24" width="12" height="18" fill="#c8342a"/>
+    <path d="M0 40 L210 40" stroke="#d9d2c7" stroke-width="2"/>
+  </g>
+  <path d="M0 470 L760 400" stroke="#8b7b72" stroke-width="10"/>
+  <path d="M0 500 L760 420" stroke="#8b7b72" stroke-width="10"/>
+  <g stroke="#5a4c46" stroke-width="7">
+    <path d="M40 464 L44 496"/><path d="M120 457 L125 488"/><path d="M200 450 L206 480"/><path d="M280 442 L286 472"/><path d="M360 435 L366 463"/><path d="M440 428 L446 455"/><path d="M520 421 L526 447"/><path d="M600 414 L605 438"/><path d="M680 407 L684 429"/>
+  </g>
+  <path d="M0 470 L760 400 M0 500 L760 420" stroke="#d8c8bc" stroke-width="3" fill="none"/>
+  <g class="train">
+    <g transform="translate(230 384) rotate(-6)">
+      <rect x="0" y="0" width="300" height="46" rx="10" fill="#f6f3ee"/>
+      <path d="M300 0 C350 4 372 24 376 46 L300 46Z" fill="#f6f3ee"/>
+      <rect x="0" y="30" width="376" height="8" fill="#1f4a9c"/>
+      <path d="M318 8 C340 12 352 20 358 30 L318 30Z" fill="#1d2440"/>
+      <g fill="#1d2440"><rect x="18" y="9" width="40" height="15" rx="3"/><rect x="70" y="9" width="40" height="15" rx="3"/><rect x="122" y="9" width="40" height="15" rx="3"/><rect x="174" y="9" width="40" height="15" rx="3"/><rect x="226" y="9" width="40" height="15" rx="3"/></g>
+      <g fill="#ffd38a" opacity=".85"><rect x="18" y="9" width="40" height="15" rx="3"/><rect x="122" y="9" width="40" height="15" rx="3"/><rect x="226" y="9" width="40" height="15" rx="3"/></g>
+      <rect x="0" y="40" width="376" height="6" fill="#c8342a"/>
+    </g>
+  </g>
+  <g stroke="#ffe7a8" stroke-width="1.5" fill="none" opacity=".9"><path d="M0 150 Q150 190 300 150 T600 150"/></g>
+  <g fill="#ffe7a8"><circle cx="40" cy="160" r="5"/><circle cx="100" cy="174" r="5"/><circle cx="160" cy="176" r="5"/><circle cx="220" cy="166" r="5"/><circle cx="300" cy="150" r="5"/><circle cx="360" cy="162" r="5"/><circle cx="420" cy="174" r="5"/><circle cx="480" cy="172" r="5"/><circle cx="540" cy="160" r="5"/></g>
+</svg>
+<figcaption>Illustration : de Paris à Séoul, sans décoller.</figcaption>
+</figure></div>
+
+<div class="head">
+  <a class="cat" href="https://www.hourrail.voyage/">Inspiration voyage</a><a class="cat" href="https://www.hourrail.voyage/" style="color:var(--blue)">Asie</a>
+  <h1>Aller en Corée du Sud sans avion : mission impossible en 2026 ?</h1>
+  <div class="meta"><span><span class="avatar" aria-hidden="true">C</span>Par Chaïna, Nerlande, Amarachi et Marielle</span><span>27 novembre 2026</span><span>8 min de lecture</span></div>
+</div>
+
+<div class="wrap">
+<article>
+  <p class="lead"><strong>Spoiler : oui, c'est possible… mais pas en ligne droite.</strong> Aucun train ne relie la France à Séoul, et en 2026 l'aventure demande plus d'organisation qu'un Paris–Lyon. Après quatre mois de stage en Corée en 2024, Chaïna, l'une de nous quatre, s'est posé la question : aurait-elle pu aller en Corée du Sud sans avion ? Routes de la soie, ferries de nuit sur la mer Jaune, cargos : on fait le point, itinéraire par itinéraire.</p>
+
+  <div class="author"><strong class="sans">À propos des autrices :</strong> cet article a été co-écrit par Chaïna, Nerlande, Amarachi et Marielle, étudiantes en école de commerce. Seule Chaïna est allée en Corée du Sud : elle y a fait un stage de quatre mois en 2024 et apprend le coréen depuis.</div>
+
+  <nav class="toc" aria-label="Sommaire"><strong>Au sommaire</strong>
+    <ol>
+      <li><a href="#train">Peut-on aller en Corée du Sud en train depuis la France ?</a></li>
+      <li><a href="#comparatif">Les 3 itinéraires en un coup d'œil</a></li>
+      <li><a href="#soie">Itinéraire 1 : la route de la soie</a></li>
+      <li><a href="#louis">Ils l'ont fait : Louis et ses trois fils</a></li>
+      <li><a href="#ferry">Quel ferry prendre entre la Chine et la Corée ?</a></li>
+      <li><a href="#japon">Itinéraire 2 : le combo Japon + Corée</a></li>
+      <li><a href="#cargo">Itinéraire 3 : la traversée en cargo</a></li>
+      <li><a href="#surplace">Voyager en Corée en train une fois sur place</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="train">Peut-on aller en Corée du Sud en train depuis la France ?</h2>
+  <p>Sur la carte, la Corée du Sud est accrochée au continent. Dans les faits, la frontière avec la Corée du Nord est fermée : aucun train ni bus de voyageurs ne la traverse (<a href="https://www.worldtravelguide.net/guides/asia/south-korea/travel-by/">World Travel Guide</a>). La dernière étape se fait donc forcément en bateau.</p>
+  <p>L'ancienne route mythique, le Transsibérien jusqu'à Vladivostok puis un ferry vers Donghae, n'existe plus : ce ferry a été arrêté en février 2020 (<a href="https://www.seat61.com/SouthKorea.htm">Seat61</a>). Et les déplacements en Russie sont formellement déconseillés par le Quai d'Orsay (<a href="https://www.diplomatie.gouv.fr/fr/information-par-pays/russie/dernieres-minutes-et-alertes">France Diplomatie</a>). Le défi : contourner la Russie.</p>
+
+  <h2 id="comparatif">Les 3 itinéraires en un coup d'œil</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Itinéraire</th><th>Durée</th><th>Budget</th><th>Difficulté</th><th>100 % sans avion ?</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Route de la soie</strong> (Turquie, Caucase, Asie centrale, Chine)</td><td>Plusieurs semaines</td><td>Élevé : environ 7 500 € par personne pour les 4 mois de voyage de Louis</td><td>Élevée</td><td class="n">Pas encore : la Caspienne se traverse en avion</td></tr>
+      <tr><td><strong>Combo Japon + Corée</strong> (si tu es déjà en Asie)</td><td>Une nuit de ferry (8 h 30 à 17 h)</td><td>Dès 9 000 yens</td><td>Facile</td><td class="y">Oui, sur ce tronçon</td></tr>
+      <tr><td><strong>Cargo</strong></td><td>Plusieurs semaines de mer</td><td>Élevé</td><td>Élevée</td><td class="y">Oui</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="soie">Itinéraire 1 : la route de la soie (le plus aventureux)</h2>
+  <p>L'idée : rejoindre la Chine par le sud, comme le fret ferroviaire qui contourne déjà la Russie via le Kazakhstan, la mer Caspienne, l'Azerbaïdjan, la Géorgie et la Turquie (<a href="https://transitaire-chine-france.com/train-chine-europe">Transitaire Chine France</a>).</p>
+
+  <div class="route" role="figure" aria-label="Carte de l'itinéraire de Paris à Incheon par la route de la soie">
+    <h3>L'itinéraire de Paris à Séoul, étape par étape</h3>
+    <ol>
+      <li>Paris<small>départ</small></li>
+      <li>Istanbul<small>≈ 50 h de train</small></li>
+      <li>Tbilissi<small>train + bus</small></li>
+      <li class="gap">Bakou<small>train rouvert en 2026</small></li>
+      <li>Kazakhstan<small>Caspienne : pas de ferry</small></li>
+      <li class="sea">Côte est chinoise<small>bus + TGV</small></li>
+      <li class="end">Incheon / Séoul<small>1 nuit de ferry</small></li>
+    </ol>
+    <div class="legend"><span><i style="background:var(--blue)"></i>Train ou bus</span><span><i style="background:repeating-linear-gradient(90deg,var(--red) 0 6px,transparent 6px 11px)"></i>Maillon manquant</span><span><i style="background:repeating-linear-gradient(90deg,var(--blue) 0 3px,transparent 3px 6px)"></i>Ferry</span></div>
+  </div>
+
+  <ol class="steps">
+    <li><strong>Paris → Istanbul</strong> en 50 h de train, via Stuttgart, Vienne et Bucarest : voir l'<a href="https://www.hourrail.voyage/fr/itineraire/paris-istanbul">itinéraire Paris–Istanbul</a>. Le train direct Bucarest–Istanbul ne circule que de mi-juin à mi-octobre.</li>
+    <li><strong>Istanbul → Tbilissi (Géorgie)</strong> par l'est de la Turquie : TGV jusqu'à Ankara (<a href="https://www.hourrail.voyage/fr/itineraire/istanbul-ankara">itinéraire Istanbul–Ankara</a>), train de nuit jusqu'à Erzurum, bus jusqu'à Batoumi puis train vers Tbilissi. Ces étapes sont détaillées dans l'<a href="https://www.hourrail.voyage/fr/itineraire/paris-keelung">itinéraire Paris–Keelung</a>. Autre option : le bus direct Istanbul–Tbilissi (26 h) de l'<a href="https://www.hourrail.voyage/fr/itineraire/paris-bangkok">itinéraire Paris–Bangkok</a>.</li>
+    <li><strong>Tbilissi → Bakou (Azerbaïdjan)</strong> : bonne nouvelle, le train de voyageurs a repris fin mai 2026, après six ans d'arrêt (<a href="https://www.idea.int/democracytracker/report/azerbaijan/may-2026">IDEA</a>).</li>
+    <li><strong>Bakou → Kazakhstan</strong> : le maillon manquant. Le ferry passagers sur la Caspienne est suspendu depuis 2020. Sa relance a été annoncée en septembre 2026, sans date pour l'instant (<a href="https://astanatimes.com/2026/09/kazakhstan-azerbaijan-move-to-revive-caspian-passenger-ferry-service/">Astana Times</a>).</li>
+    <li><strong>Kazakhstan → Chine</strong> en bus de nuit (Almaty–Urumqi, environ 24 h), puis TGV vers Xi'an et la côte est, comme dans l'<a href="https://www.hourrail.voyage/fr/itineraire/paris-keelung">itinéraire Paris–Keelung</a>.</li>
+    <li><strong>Ferry vers Incheon</strong>, à une heure de Séoul.</li>
+  </ol>
+
+  <div class="box warn"><strong class="sans">Attention :</strong> les itinéraires Paris–Keelung et Paris–Bangkok de HOURRAIL! passent par la Russie après Tbilissi. Garde seulement les tronçons cités ici et utilise le <a href="https://www.hourrail.voyage/fr/itineraires">planificateur d'itinéraires HOURRAIL!</a> pour adapter ta route.</div>
+  <p>Et le détour par l'Iran ? Les déplacements y sont formellement déconseillés en raison de la situation au Moyen-Orient (<a href="https://www.vidal.fr/actualites/25414-voyages-fortement-deconseilles-en-iran.html">Vidal / France Diplomatie</a>).</p>
+  <p class="verdict">Notre verdict : faisable sur le papier, bloqué aujourd'hui par la Caspienne. Une route à surveiller de près en 2027.</p>
+
+  <h2 id="louis">Ils l'ont fait : Louis et ses trois fils, de Nantes à Tokyo via la Corée</h2>
+  <div class="proof">
+    <div class="n">40 066 km<small>en 4 mois environ</small></div>
+    <div><p style="margin:0">La preuve que c'est possible se trouve sur HOURRAIL! : Louis Prat a quitté Nantes le 12 avril 2026 avec ses trois fils, direction Tokyo. Sa route : Italie, Grèce, Turquie, Géorgie, Kazakhstan, Ouzbékistan, Chine, puis la Corée du Sud en ferry, avec Séoul et Busan, avant un dernier ferry vers Fukuoka.</p></div>
+  </div>
+  <p>Son seul vol à l'aller ? Kutaisi (Géorgie) → Aktau (Kazakhstan), pour franchir la Caspienne. La preuve que ce maillon manque vraiment. Ses conseils : tout se réserve en ligne sans agence, et il faut compter environ 7 500 € par personne pour tout le voyage.</p>
+  <p>Lis son récit complet : <a href="https://www.hourrail.voyage/fr/blog/nantes-tokyo-en-train-en-famille">De Nantes à Tokyo en train avec ses 3 enfants</a>. Et pour d'autres grandes traversées vers l'Asie : <a href="https://www.hourrail.voyage/fr/blog/paris-bangkok-en-train">Paris–Bangkok en train</a>, <a href="https://www.hourrail.voyage/fr/blog/de-poitiers-a-taiwan-sans-avion-l-aventure-de-victor-et-lea">Poitiers–Taïwan sans avion</a> et <a href="https://www.hourrail.voyage/fr/blog/un-an-sur-les-rails-l-experience-paris-indonesie-en-train-de-delphine">Paris–Indonésie en train</a>.</p>
+
+  <h2 id="ferry">Quel ferry prendre entre la Chine et la Corée du Sud ?</h2>
+  <p>Une fois en Chine, c'est le plus simple du voyage : sept villes chinoises sont reliées à Incheon par des ferries passagers (<a href="https://www.asiae.co.kr/en/article/2025042907444103235">Asiae</a>). On dort à bord et on se réveille en Corée.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Ligne</th><th>Durée</th><th>Fréquence</th><th>Prix indicatif</th><th>À savoir</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Weihai → Incheon</strong></td><td>1 nuit</td><td>3 départs/semaine</td><td>À vérifier</td><td>Le bateau de Qingdao y est réaffecté depuis mai 2026</td></tr>
+      <tr><td><strong>Tanggu (Tianjin) → Incheon</strong></td><td>25 h</td><td>Jeudi et dimanche</td><td>888 RMB + taxes</td><td>À 1 h de train de Pékin</td></tr>
+      <tr><td><strong>Qingdao → Incheon</strong></td><td>≈ 18 h</td><td>—</td><td>149 000 à 169 000 wons</td><td>Suspendue depuis mai 2026</td></tr>
+    </tbody>
+  </table></div>
+  <p class="src">Sources : <a href="https://www.seat61.com/SouthKorea.htm">Seat61</a>, <a href="https://en.wikipedia.com/wiki/Weidong_ferry">Weidong Ferry</a>. Horaires à revérifier avant de réserver.</p>
+  <div class="box tip"><strong class="sans">Et le ferry, c'est bas carbone ?</strong> Pas vraiment. HOURRAIL! ne l'intègre que s'il n'existe aucune alternative décarbonée régulière, et en gardant la traversée la plus courte possible. Pour la Corée, c'est justement le cas : impossible d'y arriver autrement.</div>
+
+  <h2 id="japon">Itinéraire 2 : le combo Japon + Corée</h2>
+  <p>Tu es déjà en Asie ? Le Japon et la Corée se rejoignent en ferry, et c'est un vrai bonus de voyage : on arrive à Busan, la grande ville portuaire du Sud (<a href="https://www.seat61.com/SouthKorea.htm">Seat61</a>).</p>
+  <ul>
+    <li><strong>Shimonoseki → Busan</strong> (Kampu Ferry) : tous les jours, départ 18 h, arrivée 8 h 30. Environ 9 000 yens en 2e classe.</li>
+    <li><strong>Fukuoka (Hakata) → Busan</strong> (Camellia Line) : de nuit dans un sens, de jour dans l'autre. À partir de 80 000 wons.</li>
+    <li><strong>Osaka → Busan</strong> (PanStar) : environ 17 h de nuit, trois fois par semaine.</li>
+  </ul>
+  <p>Le ferry rapide Beetle entre Fukuoka et Busan, lui, a définitivement disparu.</p>
+
+  <h2 id="cargo">Itinéraire 3 : la grande traversée en cargo</h2>
+  <p>Pour les vrais aventuriers, certains porte-conteneurs acceptent quelques passagers à bord. Compte plusieurs semaines de mer et un budget conséquent, à réserver via des agences spécialisées dans le voyage en cargo.</p>
+  <p>Petite actu qui fait rêver : en 2026, le porte-conteneurs sud-coréen PanStar Acro a testé une route par l'Arctique. Parti de Busan le 22 août, il a atteint Felixstowe (Royaume-Uni) en 21 jours (<a href="https://trans.info/fr/route-arctique-l-essai-sud-coreen-est-termine-508381">Trans.info</a>). C'était un essai de fret, pas une ligne pour voyageurs, et il longe la côte russe. Mais la Corée vise des liaisons arctiques régulières d'ici 2030.</p>
+
+  <h2 id="surplace">Comment voyager en Corée du Sud en train une fois sur place ?</h2>
+  <p>Bonne nouvelle : sur place, plus besoin de l'avion du tout. Le KTX, le TGV coréen, relie Séoul à Busan en 2 h 35 environ, pour 59 800 wons en 2e classe (<a href="https://www.seat61.com/SouthKorea.htm">Seat61</a>). Depuis le port d'Incheon, Séoul est à moins d'une heure.</p>
+  <p>Pour les étudiants et jeunes voyageurs, le Korail Pass donne accès à la plupart des trains, KTX compris, pendant 2 à 5 jours, avec un tarif jeune jusqu'à 28 ans (<a href="https://pvtistes.net/dossiers/transports-coree/4/">PVTistes</a>). Et pour Jeju, l'île star du Sud, le ferry est une très bonne option.</p>
+
+  <h2>Avant de partir + notre verdict</h2>
+  <ul>
+    <li><strong>Visa :</strong> les Français n'ont pas besoin de visa pour un séjour touristique (<a href="https://www.lonelyplanet.fr/destinations/asie/coree-du-sud/comment-circuler">Lonely Planet</a>). L'autorisation électronique K-ETA est suspendue pour de nombreux pays jusqu'au 31 décembre 2026 (<a href="https://en.wikipedia.org/wiki/Visa_policy_of_South_Korea">Wikipédia</a>) : vérifie la règle en vigueur avant le départ.</li>
+    <li><strong>Sécurité :</strong> consulte les <a href="https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs">Conseils aux voyageurs</a> pour chaque pays traversé.</li>
+    <li><strong>Temps :</strong> prévois plusieurs semaines. Ici, le trajet fait partie du voyage.</li>
+  </ul>
+  <p class="verdict">Alors, mission impossible ? Pas tout à fait. Aujourd'hui, rallier Séoul 100 % sans avion relève de l'expédition, à cause du ferry de la Caspienne. Mais le train Tbilissi–Bakou a déjà rouvert, et la liaison maritime est annoncée. Le jour où ce maillon revient, la route de la soie vers la Corée redevient réaliste.</p>
+
+  <h2 id="faq">FAQ : aller en Corée du Sud sans avion</h2>
+  <div class="faq">
+    <details open><summary>Peut-on aller en Corée du Sud en train ?</summary><p>Pas jusqu'au bout : la frontière avec la Corée du Nord est fermée. La dernière étape se fait en ferry depuis la Chine ou le Japon.</p></details>
+    <details><summary>Combien de temps faut-il ?</summary><p>Plusieurs semaines depuis la France. Louis a mis environ deux mois pour rejoindre Tokyo en passant par la Corée.</p></details>
+    <details><summary>Combien ça coûte ?</summary><p>Louis a dépensé environ 7 500 € par personne pour quatre mois de voyage, transport compris. Le ferry Chine–Corée coûte autour de 150 000 wons.</p></details>
+    <details><summary>Faut-il un visa ?</summary><p>Non, pas pour un séjour touristique avec un passeport français. Il faut remplir la carte d'arrivée électronique dans les 3 jours avant l'arrivée.</p></details>
+    <details><summary>Le ferry est-il écologique ?</summary><p>Pas vraiment, mais pour la Corée, il n'existe aucune alternative décarbonée. HOURRAIL! conseille de garder la traversée la plus courte possible.</p></details>
+  </div>
+
+  <section class="cta">
+    <h2>Et toi, tu tenterais l'aventure ?</h2>
+    <p>Pour préparer ton itinéraire, télécharge l'appli HOURRAIL! (carte interactive des trajets, idées d'itinéraires, trains de nuit) et rejoins le Club HOURRAIL! pour lire tous les retours des voyageurs. On se suit ?</p>
+    <a class="btn" href="https://apps.apple.com/app/id6758237529">Télécharger l'appli</a><a class="btn ghost" href="https://www.hourrail.voyage/">Rejoindre le Club</a>
+  </section>
+
+  <div class="tags"><a href="https://www.hourrail.voyage/">#Corée du Sud</a><a href="https://www.hourrail.voyage/">#Voyage sans avion</a><a href="https://www.hourrail.voyage/">#Route de la soie</a><a href="https://www.hourrail.voyage/">#Ferry</a><a href="https://www.hourrail.voyage/">#Slow travel</a></div>
+
+  <section class="sources">
+    <h2>Sources</h2>
+    <ul>
+      <li><a href="https://www.seat61.com/SouthKorea.htm">Seat61 – Train &amp; ferry travel to South Korea</a></li>
+      <li><a href="https://www.diplomatie.gouv.fr/fr/information-par-pays/russie/dernieres-minutes-et-alertes">France Diplomatie – Russie</a></li>
+      <li><a href="https://www.idea.int/democracytracker/report/azerbaijan/may-2026">IDEA – Azerbaïdjan, mai 2026</a></li>
+      <li><a href="https://astanatimes.com/2026/09/kazakhstan-azerbaijan-move-to-revive-caspian-passenger-ferry-service/">Astana Times – ferry de la Caspienne</a></li>
+      <li><a href="https://www.asiae.co.kr/en/article/2025042907444103235">Asiae – ferries Incheon–Chine</a></li>
+      <li><a href="https://trans.info/fr/route-arctique-l-essai-sud-coreen-est-termine-508381">Trans.info – PanStar Acro</a></li>
+      <li><a href="https://pvtistes.net/dossiers/transports-coree/4/">PVTistes – transports en Corée</a></li>
+    </ul>
+  </section>
+</article>
+
+<aside>
+  <div class="sticky">
+    <div class="card">
+      <h3>Les autrices</h3>
+      <p style="margin:0"><strong>Chaïna, Nerlande, Amarachi et Marielle</strong><br>Étudiantes en école de commerce. Chaïna a fait un stage de quatre mois en Corée du Sud en 2024 et apprend le coréen.</p>
+    </div>
+    <div class="card">
+      <h3>À lire aussi sur HOURRAIL!</h3>
+      <ul>
+        <li><a href="https://www.hourrail.voyage/fr/blog/nantes-tokyo-en-train-en-famille">De Nantes à Tokyo en train avec ses 3 enfants</a><span>Témoignage</span></li>
+        <li><a href="https://www.hourrail.voyage/fr/blog/paris-bangkok-en-train">Paris–Bangkok en train</a><span>Témoignage</span></li>
+        <li><a href="https://www.hourrail.voyage/fr/blog/de-poitiers-a-taiwan-sans-avion-l-aventure-de-victor-et-lea">Poitiers–Taïwan sans avion</a><span>Témoignage</span></li>
+        <li><a href="https://www.hourrail.voyage/fr/blog/un-an-sur-les-rails-l-experience-paris-indonesie-en-train-de-delphine">Paris–Indonésie en train</a><span>Témoignage</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Itinéraires utiles</h3>
+      <ul>
+        <li><a href="https://www.hourrail.voyage/fr/itineraire/paris-istanbul">Paris → Istanbul</a><span>≈ 50 h de train</span></li>
+        <li><a href="https://www.hourrail.voyage/fr/itineraire/istanbul-ankara">Istanbul → Ankara</a><span>TGV turc</span></li>
+        <li><a href="https://www.hourrail.voyage/fr/itineraire/paris-keelung">Paris → Keelung (Taïwan)</a><span>Via l'Asie centrale</span></li>
+        <li><a href="https://www.hourrail.voyage/fr/itineraire/paris-bangkok">Paris → Bangkok</a><span>14 étapes</span></li>
+      </ul>
+    </div>
+  </div>
+</aside>
+</div>
+
+<footer><div class="in">
+  <div><strong>HOURRAIL!</strong> · le média du voyage bas carbone<br>Maquette réalisée pour un devoir de marketing (IMT BS).</div>
+  <div><a href="https://www.hourrail.voyage/">hourrail.voyage</a></div>
+</div></footer>
+</body>
+</html>
